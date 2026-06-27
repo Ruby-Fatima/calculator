@@ -5,25 +5,23 @@ let btn1 = document.querySelector("#addBtn1");
 let btn2 = document.querySelector("#addBtn2");
 let reset = document.querySelector("#resetBtn");
 
-display.value = num;
-
 btn1.addEventListener("click", () => {
     num++;
-    display.value = num;
+    display.textContent = num;
 });
 
 btn2.addEventListener("click", () => {
-    if (num > 0){
+    if(num > 0){
         num--;
-        display.value = num;
+        display.textContent = num;
     }
 });
 
-reset.addEventListener("click",()=>{
+reset.addEventListener("click", () => {
 
     display.classList.add("fly");
 
-    setTimeout(()=>{
+    setTimeout(() => {
         num = 0;
         display.textContent = num;
         display.classList.remove("fly");
