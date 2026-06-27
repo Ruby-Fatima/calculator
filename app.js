@@ -7,13 +7,13 @@ let reset = document.querySelector("#resetBtn");
 
 btn1.addEventListener("click", () => {
     num++;
-    display.textContent = num;
+    display.value = num;
 });
 
 btn2.addEventListener("click", () => {
     if(num > 0){
         num--;
-        display.textContent = num;
+        display.value = num;
     }
 });
 
@@ -23,7 +23,7 @@ reset.addEventListener("click", () => {
 
     setTimeout(() => {
         num = 0;
-        display.textContent = num;
+        display.value = num;
         display.classList.remove("fly");
     },800);
 

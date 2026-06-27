@@ -56,14 +56,22 @@ button{
     transition:.35s;
 }
 #displayBox{
-    width:120px;
-    height:60px;
+    width:140px;
+    height:70px;
+    margin:25px auto;   /* 👈 isse center me aa jayega */
     background:#1e1e1e;
-    border-radius:15px;
+    border-radius:18px;
     display:flex;
     justify-content:center;
     align-items:center;
-    overflow:hidden;
+    border:2px solid silver;
+    box-shadow:0 0 15px rgba(212,175,55,.4);
+}
+
+.buttons{
+    display:flex;
+    justify-content:center;
+    gap:18px;
 }
 
 #Number{
